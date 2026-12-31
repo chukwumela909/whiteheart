@@ -44,7 +44,7 @@ const SLIDES: Slide[] = [
         alt: "Two friends laughing as they walk past a shopfront, wearing the Whiteheart cap and beanie",
         title: "Community",
         lines: ["New pieces land on", "our socials first"],
-        href: "https://www.instagram.com/whiteheartconcepts?srtk=MWt5cWZ6aWRuczNqcw%3D%3D&utm_source=qr",
+        href: "https://www.tiktok.com/@whiteheart_outfits",
         external: true,
         focus: "78% 50%",
     },

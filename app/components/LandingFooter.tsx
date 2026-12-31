@@ -24,7 +24,6 @@ const COLUMNS: { title: string; links: FooterLink[] }[] = [
     {
         title: "Social",
         links: [
-            { label: "Instagram", href: "https://www.instagram.com/whiteheartconcepts?srtk=MWt5cWZ6aWRuczNqcw%3D%3D&utm_source=qr", external: true },
             { label: "TikTok", href: "https://www.tiktok.com/@whiteheart_outfits", external: true },
             { label: "Pinterest", href: "https://pin.it/7ptAQ8aEP", external: true },
             { label: "X", href: "https://x.com/thebrandwh?s=21", external: true },

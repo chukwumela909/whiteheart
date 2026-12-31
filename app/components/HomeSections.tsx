@@ -21,7 +21,7 @@ export interface HomeProduct {
     sizes?: { name: string; stock: number }[] | null;
 }
 
-const INSTAGRAM = "https://www.instagram.com/whiteheartconcepts?srtk=MWt5cWZ6aWRuczNqcw%3D%3D&utm_source=qr";
+const TIKTOK = "https://www.tiktok.com/@whiteheart_outfits";
 const WHATSAPP = "https://wa.me/qr/ZLOYJC5K3GZXG1";
 
 /** Small bold capitals used for every label on the page. */
@@ -282,7 +282,7 @@ const TILES: Tile[] = [
     },
     {
         label: "Our community",
-        href: INSTAGRAM,
+        href: TIKTOK,
         external: true,
         alt: "Two friends in Whiteheart tees on a tennis court",
         cell: "col-span-2 md:col-span-1",
@@ -404,8 +404,7 @@ function Lookbook() {
 /* ────────────────────────── Socials ────────────────────────── */
 
 const SOCIALS = [
-    { name: "Instagram", handle: "@whiteheartconcepts", note: "New pieces land here first.", action: "Follow", href: INSTAGRAM },
-    { name: "TikTok", handle: "@whiteheart_outfits", note: "The pieces in motion.", action: "Follow", href: "https://www.tiktok.com/@whiteheart_outfits" },
+    { name: "TikTok", handle: "@whiteheart_outfits", note: "The pieces in motion.", action: "Follow", href: TIKTOK },
     { name: "Pinterest", handle: "WhiteHeart", note: "Looks worth saving.", action: "Follow", href: "https://pin.it/7ptAQ8aEP" },
     { name: "X", handle: "@thebrandwh", note: "Drop news, as it happens.", action: "Follow", href: "https://x.com/thebrandwh?s=21" },
     { name: "WhatsApp", handle: "Chat with us", note: "Questions about sizes and stock, answered.", action: "Message", href: WHATSAPP },
